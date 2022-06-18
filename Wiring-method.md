@@ -1,0 +1,3 @@
+# 1.Wiring method of using the mircocontroller to control motor rotation
+
+The wiring method of using the single chip microcomputer to control the rotation of the motor is shown in below. The power supply of the microcontroller is connected to the COM of the drive module; the PWM pin is connected to the PWM output of the microcontroller for speed regulation; IN1 and IN2 are connected to the two IOs of the microcontroller to control the forward and reverse rotation and braking of the motor ; 5VO can provide 5V power supply for the microcontroller.The control signal logic is shown in Table 1 and Table 2.

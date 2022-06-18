@@ -8,7 +8,6 @@
 |Control signal high level voltage(VHI)| 2.0V～5.5V | Compatible with 3.3V and 5V TTL |
 |Control signal low level voltage(VLI)| 0V～0.8V | 0V when floating |
 |Control signal current| 50uA | When the control signal voltage is 5V |
-|Subdivision| 1-256(1,2,4,8,16,32,64,128,256 can be set by the key,and others can be set by serial port) | 16,32,64,128,256 |
 |PWM range supported| 0.1%～100.0% |  |
 |Input PWM signal frequency range| 0~100KHz | 20KHz recommended |
 |PWM minimum effective pulse width| 200ns ||
